@@ -1,0 +1,40 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+*.egg
+
+# Testing
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Project
+*.pdf
+paper_text.txt
+paper_audit.txt
+*.tmp
+
+# Test output
+key.json
+sess.json
+sig.json
+sig2.json
+session.json
+tests/key.json
+tests/session.json
+tests/sig.json
+tests/sig2.json
