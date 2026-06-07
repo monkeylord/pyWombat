@@ -6,6 +6,8 @@
 > Standard Group Action Assumptions and More."* EUROCRYPT 2026.
 > https://eprint.iacr.org/2026/928
 
+A vibe coding project with OpenCode + DeepSeekV4 Pro
+
 ## 概述 Overview
 
 Wombat 是一个基于密码学群作用 (group action) 的后量子**盲签名** (blind signature) 框架。
